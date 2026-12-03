@@ -121,7 +121,9 @@ const ContactModal = ({ isOpen, onClose }) => {
             <p>
               We look forward to connecting with you. Email our office at{' '}
               <a href="mailto:jim@jinmotion.co" style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}>jim@jinmotion.co</a>
-              {' '}or fill out the form below.
+              {', call '}
+              <a href="tel:+16045068638" style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}>604-506-8638</a>
+              {', or fill out the form below.'}
             </p>
 
             {status === 'error' && (

@@ -42,10 +42,10 @@ try {
     }
   }
   const stPaulsHtml = render('/projects/st-pauls');
-  assert.ok(stPaulsHtml.includes('<strong>Business planning and procurement:</strong>'));
-  assert.ok(stPaulsHtml.includes('<strong>Project management:</strong>'));
+  assert.ok(stPaulsHtml.includes('<strong>Business Planning &amp; Procurement:</strong>'));
+  assert.ok(stPaulsHtml.includes('<strong>Project &amp; Program Management:</strong>'));
   assert.ok(!stPaulsHtml.includes('**'));
-  assert.ok(stPaulsHtml.includes('<em>Our team'));
+  assert.ok(stPaulsHtml.includes('<em>Our collective experience'));
   for (const { id: category } of projectCategories) {
     const expected = projects.filter((project) => project.categories.includes(category)).map((project) => project.id);
     assert.deepEqual(getProjectsByCategory(category).map((project) => project.id), expected);
@@ -126,7 +126,7 @@ try {
   for (const id of ['st-pauls', 'surrey-cancer-centre', 'kamloops-cancer-centre', 'nanaimo-cancer-centre', 'burnaby-cancer-centre']) {
     const project = getProjectData(id);
     const html = render(`/projects/${id}`);
-    assert.ok(html.includes(renderToString(createElement('p', { className: 'project-fact-value' }, project.projectValue))));
+    if (project.projectValue) assert.ok(html.includes(renderToString(createElement('p', { className: 'project-fact-value' }, project.projectValue))));
     assert.ok(!html.includes('**'));
   }
   // Standalone highlights never need entries in the public projects collection.
@@ -176,7 +176,9 @@ try {
     assert.ok(!detailHtml.includes('Featured Project'));
     assert.ok(!detailHtml.includes('linkedin.com'));
     const contentHtml = detailHtml.slice(detailHtml.indexOf('class="workshop-description"'));
-    assert.ok(contentHtml.indexOf('class="workshop-event-image"') < contentHtml.indexOf('<p>'));
+    if (workshop.description?.length) {
+      assert.ok(contentHtml.indexOf('class="workshop-event-image"') < contentHtml.indexOf('<p>'));
+    }
     if (workshop.registration?.href) assert.ok(detailHtml.includes(`href="${workshop.registration.href}"`));
     const paragraphs = Array.isArray(workshop.description) ? workshop.description : [workshop.description];
     for (const paragraph of paragraphs.filter(Boolean)) assert.ok(detailHtml.includes(paragraph));

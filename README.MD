@@ -29,7 +29,7 @@ Each project has a `categories` array containing one or more IDs: `infrastructur
 
 ### Project methodology stages
 
-Each project in `src/data/siteContent.js` has a `methodologyStages` array. Add the IDs `vision`, `roadmap`, `implement`, `realize`, and/or `celebrate` to highlight J in Motion's participation. Omitted stages appear grey in the compact list in the project sidebar. For example, `methodologyStages: ['vision', 'roadmap', 'implement', 'realize']` highlights every stage except Celebrate. St. Paul's uses this configuration; other projects start with empty arrays awaiting participation details. The project export includes these settings as a comma-separated list of stage titles, including an empty row when no stages are highlighted.
+Each project in `src/data/siteContent.js` has a `methodologyStages` array. Add the IDs `vision`, `roadmap`, `implement`, `realize`, and/or `celebrate` to highlight J in Motion's participation. The stored IDs `implement` and `realize` now display as Mobilize and Deliver; keeping these IDs preserves existing project settings. Omitted stages appear grey in the compact list in the project sidebar. For example, `methodologyStages: ['vision', 'roadmap', 'implement', 'realize']` highlights every stage except Celebrate. St. Paul's uses this configuration; other projects start with empty arrays awaiting participation details. The project export includes these settings as a comma-separated list of stage titles, including an empty row when no stages are highlighted.
 
 ### Exporting project content
 

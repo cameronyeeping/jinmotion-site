@@ -36,7 +36,7 @@ const AboutPage = ({ onContactClick }) => {
                         <h2 className="heading-accent" style={{ fontFamily: 'var(--font-heading)', fontSize: '2.5rem', color: 'var(--text-dark-primary)', margin: '0 0 32px 0', lineHeight: 1.3 }}>
                             {aboutPage.content.heading}
                         </h2>
-                        <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
+                        <div style={{ display: 'flex', flexDirection: 'column', gap: '24px', maxWidth: '800px' }}>
                             {aboutPage.content.paragraphs.map((paragraph, index) => (
                                 <p 
                                     key={index} 
@@ -51,14 +51,13 @@ const AboutPage = ({ onContactClick }) => {
                                 </p>
                             ))}
                         </div>
-                        <dl className="about-lifecycle">
+                        <ul className="about-lifecycle">
                             {aboutPage.content.lifecycle.map((area) => (
-                                <div key={area.title}>
-                                    <dt>{area.title}</dt>
-                                    <dd>{area.description}</dd>
-                                </div>
+                                <li key={area.title}>
+                                    <span className="about-lifecycle-title">{area.title}</span>
+                                </li>
                             ))}
-                        </dl>
+                        </ul>
                         <p className="about-content-closing">{aboutPage.content.closing}</p>
                     </div>
 

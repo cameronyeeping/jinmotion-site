@@ -98,9 +98,9 @@ const TeamPage = ({ onContactClick }) => {
             <section className="hero-wrapper" style={{ minHeight: '50vh', position: 'relative', display: 'flex', alignItems: 'center', paddingTop: '80px' }}>
                 <div className="hero-bg-media" style={{ position: 'absolute', inset: 0, zIndex: -2 }}>
                     <img
-                        src="/vancouver.webp"
-                        alt="Team Background"
-                        style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+                        src={aboutPage.team.bgImage}
+                        alt={aboutPage.team.bgAlt}
+                        style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 75%', display: 'block' }}
                     />
                 </div>
                 <div className="hero-overlay" style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to right, rgba(35, 24, 21, 0.8), rgba(35, 24, 21, 0.5))', zIndex: -1 }}></div>

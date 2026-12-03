@@ -136,20 +136,7 @@ export default function MethodologyGraphic({ compact = false, activeStages = [] 
                       {step.title}
                     </h3>
 
-                    {/* 
-
-                    <p style={{
-                      fontSize: '0.875rem',
-                      lineHeight: 1.5,
-                      color: 'var(--text-dark-primary, #1F1513)',
-                      margin: '0 0 20px 0',
-                      minHeight: '42px',
-                    //   textAlign: 'center'
-                    }}>
-                      {step.description}
-                    </p>
-                    */}
-                    {/* Step Description */}
+                    <p className="methodology-step-description">{step.description}</p>
 
                     {/* Divider Line */}
                     <div style={{

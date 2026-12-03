@@ -63,7 +63,8 @@ const ServiceCategoryCard = ({ category }) => {
                 fontSize: '1rem',
                 lineHeight: 1.65,
                 margin: 0,
-                alignSelf: 'start'
+                alignSelf: 'start',
+                whiteSpace: 'pre-line'
             }}>
                 {category.description}
             </p>

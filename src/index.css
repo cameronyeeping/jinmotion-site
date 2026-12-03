@@ -1263,9 +1263,8 @@ section[id] {
 .project-description-block li { padding-left: 6px; }
 .project-description-block li::marker { color: var(--accent-green); }
 
-.about-lifecycle { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 36px; padding: 32px; margin: 32px 0; border-radius: var(--radius-lg); background: #EAF0E9; }
-.about-lifecycle dt { color: var(--accent-green); font-family: var(--font-heading); font-size: 1.125rem; font-weight: 700; line-height: 1.4; margin: 0 0 8px; }
-.about-lifecycle dd { color: var(--text-dark-secondary); font-size: 1rem; font-weight: 400; line-height: 1.7; margin: 0; }
+.about-lifecycle { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 36px; padding: 32px; margin: 32px 0; border-radius: var(--radius-lg); background: #EAF0E9; list-style: none; }
+.about-lifecycle-title { display: block; color: var(--accent-green); font-family: var(--font-heading); font-size: 1.125rem; font-weight: 700; line-height: 1.4; margin: 0; }
 .about-content-closing { color: var(--text-dark-secondary); font-size: 1.125rem; line-height: 1.7; margin: 0; }
 @media (max-width: 600px) {
     .about-lifecycle { grid-template-columns: minmax(0, 1fr); padding: 24px; gap: 24px; }
@@ -1293,3 +1292,7 @@ section[id] {
 
 .project-fact-label { font-size: 0.75rem; font-weight: 700; color: var(--text-dark-primary); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 6px; }
 .project-fact-value { font-size: 0.875rem; color: var(--text-dark-secondary); line-height: 1.5; margin: 0; }
+
+.about-content-closing { max-width: 800px; }
+
+.methodology-step-description { font-size: 0.875rem; line-height: 1.5; color: var(--text-dark-secondary); margin: 0 0 18px; min-height: 63px; text-align: center; }
