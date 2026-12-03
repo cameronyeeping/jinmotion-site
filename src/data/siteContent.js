@@ -26,8 +26,13 @@ export const connectLinks = [
 ];
 
 export const ctaBanner = {
-    label: "Let's talk.",
-    buttonText: 'Get in touch',
+    "label": "Let’s move your project forward.",
+    "buttonText": "Get in touch"
+};
+
+export const contactContent = {
+    "heading": "Tell us what you’re working on.",
+    "introduction": "Whether you are defining a new initiative, navigating a complex investment decision, mobilizing a project or addressing delivery challenges, we would welcome a conversation about how we can help."
 };
 
 export const projectCategories = [
@@ -61,16 +66,15 @@ export const projects = [
         "client": "Providence Health Care",
         "city": "Vancouver",
         "country": "Canada",
-        "short_description": "Owner-side leadership from business planning and procurement through project delivery, digital integration and operational readiness.",
+        "short_description": "Owner-side leadership connecting strategic investment, capital delivery and digital readiness.",
         "long_description": [
-            "Providence Health Care, a publicly funded healthcare organization and the owner and operator of St. Paul’s Hospital, is undertaking one of British Columbia’s largest and most ambitious healthcare infrastructure developments.",
-            "The new $2.27 billion, 548-bed hospital is the centrepiece of the Jim Pattison Medical Campus, an integrated health campus located in Vancouver’s False Creek Flats, on the traditional, ancestral and unceded territories of the Musqueam, Squamish and Tsleil-Waututh Nations.",
-            "Procured through a Design-Build-Finance (DBF) delivery model and built around an ambitious digital vision, the new hospital is designed to transform care delivery, advance clinical innovation and integrate healthcare, technology, research and education. It is scheduled to welcome its first patients in 2027.",
-            "J in Motion consultants held senior leadership roles within Providence Health Care’s project organization, bringing complementary expertise across three critical areas of the development.",
-            "**Business Planning & Procurement:** Led business case development, executive and government approvals, procurement strategy and delivery model development. Directed the owner’s DBF procurement from procurement readiness through RFQ, RFP and evaluation, under independent fairness oversight, followed by contract negotiations and commercial execution through to financial close.",
-            "**Project & Program Management:** Directed design management and led integrated project management and the Project Management Office (PMO), aligning strategic objectives, clinical requirements and project delivery. Oversaw critical planning, cross-functional coordination and decision-making, with executive reporting on governance, scope, schedule, budget and risk.",
-            "**Digital & Technology Leadership:** Directed the owner’s $450 million information management and information technology (IMIT) portfolio, encompassing more than 50 concurrent projects. Led the integration of enterprise technology, command centres, security systems, digital infrastructure and the Cerner electronic health record, together with activation and go-live readiness.",
-            "*Our collective experience on the New St. Paul’s Hospital demonstrates what J in Motion brings to owners: the ability to connect strategic ambition, complex delivery and operational outcomes across the full project lifecycle.*"
+            "Providence Health Care is developing the New St. Paul’s Hospital as the centrepiece of the Jim Pattison Medical Campus in Vancouver’s False Creek Flats, on the traditional, ancestral and unceded territories of the Musqueam, Squamish and Tsleil-Waututh Nations.",
+            "The hospital is designed to transform care delivery, advance clinical innovation and integrate healthcare, technology, research and education. It is scheduled to welcome its first patients in 2027.",
+            "J in Motion consultants held senior leadership roles within Providence Health Care’s project organization, with complementary responsibilities across business planning, procurement, project delivery and digital integration.",
+            "**Business planning & procurement:** Led business case development, executive and government approvals, procurement strategy and delivery model development. Directed the owner’s Design-Build-Finance procurement from readiness through requests for qualifications, proposals and evaluation under independent fairness oversight, followed by contract negotiations and financial close.",
+            "**Project & program leadership:** Directed design management and led integrated project management and the Project Management Office, coordinating clinical requirements, strategic objectives and delivery activities. Provided executive reporting on governance, scope, schedule, budget and risk.",
+            "**Digital & technology leadership:** Directed the $450 million digital and technology portfolio of more than 50 concurrent projects, integrating enterprise systems, command centres, security, digital infrastructure and the Cerner electronic health record with activation and go-live readiness.",
+            "*Our collective experience on the New St. Paul’s Hospital demonstrates how J in Motion connects investment decisions, complex delivery and operational requirements across the project lifecycle.*"
         ],
         "image": "/nsph/nsph.jpeg",
         "galleryImages": [
@@ -84,11 +88,9 @@ export const projects = [
             "$450M technology portfolio"
         ],
         "scopeElements": [
-            "Business planning and government approvals",
-            "DBF procurement through financial close",
-            "Design management and PMO leadership",
-            "Digital and technology integration",
-            "Operational readiness and activation"
+            "Business planning & procurement",
+            "Project & program leadership",
+            "Digital & technology leadership"
         ],
         "yearLabel": "Opening year",
         "projectValue": "$2.27B",
@@ -105,15 +107,14 @@ export const projects = [
         "client": "Northern Health",
         "city": "Dawson Creek",
         "country": "Canada",
-        "short_description": "Strategic advisory and operational readiness planning to support a coordinated transition from construction completion to opening day.",
+        "short_description": "Strategic advisory and integrated readiness planning for a coordinated transition to opening day.",
         "long_description": [
-            "Northern Health, the regional health authority responsible for delivering healthcare services across northern British Columbia, is developing a new $590 million hospital to replace the existing Dawson Creek & District Hospital.",
-            "Located on a greenfield site within Treaty 8 territory, the new 263,000-square-foot, three-storey facility will expand healthcare capacity and improve access to care for communities across the Peace Region.",
-            "Delivered through a Design-Build procurement model and targeting LEED Gold certification, the hospital will provide 70 inpatient beds, an expanded emergency department, surgical services, maternity care, mental health services, chemotherapy, diagnostic imaging and ambulatory care. The new facility is anticipated to welcome its first patients in 2027.",
+            "Northern Health is developing a new 263,000-square-foot, three-storey hospital on a greenfield site within Treaty 8 territory to replace the existing facility and improve access to care across the Peace Region.",
+            "Targeting LEED Gold certification, the hospital will provide an expanded emergency department, surgery, maternity care, mental health services, chemotherapy, diagnostic imaging and ambulatory care. It is anticipated to welcome its first patients in 2027.",
             "J in Motion works alongside senior project leaders at Angus Connect, a division of H.H. Angus & Associates, and Northern Health to support operational readiness and transition planning.",
-            "**Operational Readiness & Activation:** Providing strategic advice on the planning and coordination required to transition a newly constructed facility into a fully functioning hospital, connecting facility readiness with clinical, technology and operational requirements.",
-            "**Integrated Roadmap & Transition Planning:** Developing the roadmap to opening day, establishing key milestones, sequencing activities, identifying critical dependencies and defining detailed project deliverables to support a coordinated transition into the new hospital.",
-            "**Strategic Advisory & Decision Support:** Supporting senior project leadership in navigating complex readiness requirements, establishing delivery priorities and maintaining alignment between project and operational teams.",
+            "**Operational readiness & activation:** Provide strategic advice on the planning and coordination required to bring a newly constructed facility into operation, connecting facility readiness with clinical, technology and operational requirements.",
+            "**Integrated roadmap & transition planning:** Develop the roadmap to opening day, sequencing activities, defining milestones and deliverables, and identifying critical dependencies across the transition program.",
+            "**Strategic advisory & decision support:** Help senior project leaders navigate readiness requirements, prioritize delivery activities and maintain alignment between project and operational teams.",
             "*Our work on the Dawson Creek & District Hospital reflects J in Motion’s understanding that successful infrastructure delivery extends beyond construction completion—it is about preparing people, technology and facilities to deliver care from opening day.*"
         ],
         "image": "/dawson/dawson-creek-render.jpg",
@@ -131,11 +132,9 @@ export const projects = [
             "Opening spring 2027"
         ],
         "scopeElements": [
-            "Operational readiness and activation",
-            "Integrated roadmap to opening day",
-            "Transition planning and critical dependencies",
-            "Strategic advisory and decision support",
-            "Coordination with Angus Connect and Northern Health"
+            "Operational readiness & activation",
+            "Integrated roadmap & transition planning",
+            "Strategic advisory & decision support"
         ],
         "projectValue": "$590M",
         "deliveryModel": "Design-Build",
@@ -150,7 +149,7 @@ export const projects = [
             "realize",
             "celebrate"
         ],
-        "title": "BC Children’s & Women’s Hospital Redevelopment",
+        "title": "BC Children’s and BC Women’s Hospital Redevelopment",
         "categories": [
             "infrastructure",
             "advisory"
@@ -159,18 +158,17 @@ export const projects = [
         "client": "Provincial Health Services Authority",
         "city": "Vancouver",
         "country": "Canada",
-        "short_description": "Owner-side leadership across the full capital project lifecycle, from business planning, enabling works and P3 procurement through project delivery, technology integration, hospital activation and repurposing of existing facilities.",
+        "short_description": "Comprehensive capital leadership within an active healthcare campus, from procurement to activation and closeout.",
         "long_description": [
-            "The Provincial Health Services Authority (PHSA), responsible for delivering specialized healthcare services across British Columbia, undertook a major redevelopment of the BC Children’s Hospital and BC Women’s Hospital + Health Centre campus in Vancouver.",
-            "Delivered through a Public-Private Partnership (P3) procurement model, the redevelopment included the eight-storey, 640,000-square-foot Teck Acute Care Centre, which opened in October 2017. The facility brings together specialized pediatric, maternity and neonatal services in a modern, technology-enabled environment designed to support patient- and family-centred care.",
-            "The broader redevelopment encompassed enabling works, new hospital development, transition of clinical services and repurposing of existing facilities within an active healthcare campus.",
-            "J in Motion consultants held senior leadership roles within PHSA’s project organization, leading the capital redevelopment and its associated technology and operational readiness programs across the full project lifecycle.",
-            "**Business Planning & Procurement:** Led business case development, project definition, governance, executive and government approvals, and procurement strategy. Directed the owner’s P3 procurement, commercial negotiations and contractual arrangements, establishing the foundations for successful project delivery.",
-            "**Enabling Works & Campus Redevelopment:** Led the planning and delivery of enabling works required to facilitate the new hospital development while maintaining continuity of clinical operations across an active healthcare campus. Directed the planning and repurposing of existing facilities to accommodate evolving clinical and operational requirements and realize the broader campus vision.",
-            "**Capital Project Leadership & Contract Management:** Led overall project delivery on behalf of the owner, overseeing design, construction, scope, budget, schedule and risk. Directed contract management, commercial negotiations, issue resolution and stakeholder coordination throughout the delivery period, including the management of contractual obligations, project completion and contract closeout.",
-            "**Digital & Technology Leadership:** Led the owner’s technology capital portfolio and execution of the P3 technology scope. Established a collaborative delivery framework between PHSA, the building consortium and subcontractors, integrating owner-side technology projects with the construction schedule. Translated clinical and operational requirements into technology deliverables and led future-state workflow redesign.",
-            "**Operational Readiness & Activation:** Led IMIT transition, operational readiness and facility activation, integrating technology implementation, staff training, clinical workflows and go-live support. Coordinated transition and handover to operations to support continuity of care from opening day.",
-            "*Our collective experience on the BC Children’s & Women’s Hospital Redevelopment demonstrates J in Motion’s ability to lead complex, multiphase healthcare developments, integrating capital delivery, commercial management, technology and operational transformation while maintaining continuity of patient care.*"
+            "The Provincial Health Services Authority (PHSA) undertook a major redevelopment of the BC Children’s Hospital and BC Women’s Hospital + Health Centre campus. Its eight-storey Teck Acute Care Centre opened in October 2017, bringing together specialized pediatric, maternity and neonatal services in a patient- and family-centred environment.",
+            "The broader redevelopment included enabling works, new hospital development, clinical transition and repurposing of existing facilities within an operating healthcare campus.",
+            "J in Motion consultants held senior leadership roles within PHSA’s project organization, leading the capital redevelopment and associated digital and operational readiness programs.",
+            "**Business planning & procurement:** Led project definition, business case development, governance, executive and government approvals, P3 procurement and commercial negotiations.",
+            "**Enabling works & campus redevelopment:** Directed enabling works and the planning and repurposing of existing facilities while maintaining continuity of clinical operations.",
+            "**Capital delivery & contract management:** Led overall owner-side delivery, overseeing design, construction, scope, budget, schedule and risk. Managed contractual obligations, commercial negotiations, issue resolution, project completion and contract closeout.",
+            "**Digital & technology leadership:** Led the owner’s digital and technology capital portfolio and P3 technology scope, coordinating the building consortium, subcontractors and owner-side teams to integrate clinical and operational requirements with construction delivery.",
+            "**Operational readiness & activation:** Led digital transition, workflow redesign, staff training coordination, readiness, go-live support and handover to operations.",
+            "*Our collective experience on this redevelopment demonstrates the importance of integrating capital delivery, commercial management, technology and clinical transition while protecting continuity of patient care.*"
         ],
         "image": "/bc-childrens/bc-childrens.jpg",
         "galleryImages": [
@@ -185,12 +183,11 @@ export const projects = [
             "Opened October 2017"
         ],
         "scopeElements": [
-            "Business planning and P3 procurement",
-            "Enabling works and campus redevelopment",
-            "Capital project leadership and contract management",
-            "Digital and technology leadership",
-            "Operational readiness and activation",
-            "Repurposing of existing facilities"
+            "Business planning & procurement",
+            "Enabling works & campus redevelopment",
+            "Capital delivery & contract management",
+            "Digital & technology leadership",
+            "Operational readiness & activation"
         ],
         "deliveryModel": "Public-Private Partnership (P3)"
     },
@@ -249,13 +246,15 @@ export const projects = [
         "client": "BC Cancer (PHSA), with Interior Health",
         "city": "Kamloops",
         "country": "Canada",
-        "short_description": "Owner's-side leadership turning regional cancer care needs into a new cancer centre for the BC Interior",
+        "short_description": "Translating provincial cancer care priorities into a new regional treatment centre.",
         "long_description": [
-            "The new $386 million BC Cancer centre at Royal Inland Hospital in Kamloops brings radiation therapy closer to home for patients across the Interior. It sits within the traditional, ancestral and unceded territory of the Tk̓emlúps te Secwépemc. It includes three linear accelerators, radiation therapy planning with a CT simulator, diagnostic MRI and an outpatient oncology unit. Operated by BC Cancer in partnership with Interior Health, it is scheduled to open to patients in 2028.",
-            "J in Motion consultants held senior leadership roles on the owner's team for the BC Cancer Centre, from early planning through design and into construction.",
-            "**Planning and business development:** led the strategic development of the BC Cancer Kamloops project, translating regional cancer care needs into a defined infrastructure solution: establishing the vision, directing concept development and business planning, defining the scope, capital budget and schedule, managing design on the owner's behalf, and securing executive and government approvals.",
-            "**IMIT leadership:** led the owner's BC Cancer technology planning and delivery from business case through design and into construction, leading a $25 million IMIT program: defining technology scope and budget, integrating IMIT and clinical technology requirements, including radiation therapy systems, into design, and aligning technology procurement with the construction schedule.",
-            "*Our work on Kamloops reflects what we bring to every owner: turning a regional need into an approved, buildable plan, and seeing it through to construction.*"
+            "The new BC Cancer centre at Royal Inland Hospital will expand access to specialized cancer care across the BC Interior. Located within the traditional, ancestral and unceded territory of the Tk̓emlúps te Secwépemc, the centre will provide radiation therapy, diagnostic imaging and outpatient oncology services, including three linear accelerators, a CT simulator and diagnostic MRI.",
+            "Operated by BC Cancer in partnership with Interior Health, it is scheduled to open in 2028. The project is one of four developments identified through the provincial cancer care infrastructure strategy.",
+            "J in Motion consultants provided senior owner-side leadership from project initiation through business planning, design and construction.",
+            "**Project initiation & governance:** Established the project vision, delivery strategy and decision-making framework; built multidisciplinary project teams; and implemented executive reporting and accountability structures.",
+            "**Planning & capital delivery:** Directed concept and business plan development, defined scope, capital budget and schedule, managed stakeholder engagement and design development, and secured executive and government approvals.",
+            "**Digital & technology leadership:** Led the $25 million digital health and technology portfolio, defining strategy, scope and budget, integrating specialized clinical and radiation therapy systems into design, and coordinating procurement and implementation with construction.",
+            "*Our work on BC Cancer Kamloops demonstrates how J in Motion turns provincial healthcare priorities into approved, deliverable infrastructure plans that bring specialized care closer to home.*"
         ],
         "image": "/bc-cancer/kamloops.png",
         "galleryImages": [
@@ -269,11 +268,9 @@ export const projects = [
             "Oncology ambulatory care"
         ],
         "scopeElements": [
-            "Project vision and concept",
-            "Business plan and government approval",
-            "Scope, budget and schedule",
-            "Design management",
-            "IMIT from business case through construction"
+            "Project initiation & governance",
+            "Planning & capital delivery",
+            "Digital & technology leadership"
         ],
         "deliveryModel": "Design-build",
         "projectValue": "$386M",
@@ -294,13 +291,15 @@ export const projects = [
         "client": "BC Cancer (PHSA), with Island Health",
         "city": "Nanaimo",
         "country": "Canada",
-        "short_description": "Owner's-side leadership for a new regional cancer centre bringing radiation therapy and chemotherapy together on central Vancouver Island",
+        "short_description": "Aligning clinical service needs, capital planning and digital delivery to expand cancer care on Vancouver Island.",
         "long_description": [
-            "The new $311 million BC Cancer centre at Nanaimo Regional General Hospital brings radiation therapy and chemotherapy together in one location for patients on central Vancouver Island. It sits within the traditional territory of the Snuneymuxw First Nation. It includes four linear accelerator vaults, 16 systemic therapy bays, CT and PET/CT scanners, an oncology ambulatory care unit and an oncology pharmacy. Operated by BC Cancer in partnership with Island Health, it is scheduled to open in 2028.",
-            "J in Motion consultants held senior leadership roles on the owner's team for the BC Cancer Centre, from early planning through design and into construction.",
-            "**Planning and business development:** directed planning and development of the BC Cancer Nanaimo project, aligning regional service delivery objectives with infrastructure requirements: leading the business case and facility concept, defining the scope, capital budget and schedule, managing design on the owner's behalf, and leading executive and government approvals.",
-            "**IMIT leadership:** led the owner's BC Cancer technology planning and delivery from business case through design and into construction, leading a $25 million IMIT program: defining technology scope and budget, integrating IMIT and clinical technology requirements, including radiation therapy and imaging systems, into design, and aligning technology procurement with the construction schedule.",
-            "*Our work on Nanaimo reflects what we bring to every owner: aligning service goals, infrastructure and technology so care can be delivered closer to home.*"
+            "The new BC Cancer centre at Nanaimo Regional General Hospital will bring radiation therapy and chemotherapy together for patients across central Vancouver Island. Situated within the traditional territory of the Snuneymuxw First Nation, the facility will accommodate four linear accelerator vaults, 16 systemic therapy bays, CT and PET/CT imaging, an oncology ambulatory care unit and an oncology pharmacy.",
+            "A priority within the provincial cancer care infrastructure strategy, the centre will be operated by BC Cancer in partnership with Island Health and is scheduled to open in 2028.",
+            "J in Motion consultants held senior roles on the owner’s team, guiding the development from inception and mobilization through planning, design and into construction.",
+            "**Project mobilization & governance:** Established the project mandate and organizational structure, assembled and directed multidisciplinary teams, and introduced executive reporting, risk management and project controls.",
+            "**Planning & investment approvals:** Translated regional clinical objectives into facility requirements, led concept and business case development, established scope, budget and schedule, and oversaw design and executive and government approvals.",
+            "**Digital & technology leadership:** Directed the $25 million digital health and technology program, coordinating digital infrastructure planning, clinical systems integration and procurement with oncology, imaging and construction requirements.",
+            "*Our work on BC Cancer Nanaimo reflects J in Motion’s integrated approach to planning infrastructure and technology around the clinical services patients and communities need.*"
         ],
         "image": "/bc-cancer/nanaimo.jpg",
         "galleryImages": [
@@ -314,11 +313,9 @@ export const projects = [
             "Oncology pharmacy"
         ],
         "scopeElements": [
-            "Business case and facility concept",
-            "Regional service alignment",
-            "Scope, budget and schedule",
-            "Design management",
-            "IMIT from business case through construction"
+            "Project mobilization & governance",
+            "Planning & investment approvals",
+            "Digital & technology leadership"
         ],
         "deliveryModel": "Construction management",
         "projectValue": "$311M",
@@ -339,13 +336,15 @@ export const projects = [
         "client": "BC Cancer (PHSA), with Fraser Health",
         "city": "Surrey",
         "country": "Canada",
-        "short_description": "Owner's-side leadership for a new hospital and regional cancer centre serving one of BC's fastest-growing communities",
+        "short_description": "Integrating a regional cancer centre within a major new acute care hospital.",
         "long_description": [
-            "The new Surrey hospital and BC Cancer Centre in Cloverdale is a $2.88 billion, 168-bed acute care hospital with an integrated regional cancer centre. It sits within the traditional, ancestral and unceded shared territories of the Kwantlen, Katzie and Semiahmoo First Nations. Procured by Fraser Health as a design-build project, it is designed as a fully digital, all-electric facility, with construction completion expected in 2029 and first patients in 2030.",
-            "J in Motion consultants held senior leadership roles on the owner's team for the BC Cancer Centre, from early planning through design and into construction.",
-            "**Planning and business development:** led the planning and business development of the BC Cancer Surrey project to meet growing regional cancer care demand: shaping the strategic vision, infrastructure approach and concept, developing the business plan, scope, capital budget and schedule, managing design on the owner's behalf, and securing executive and government approvals.",
-            "**IMIT leadership:** led the owner's BC Cancer technology planning and delivery from business case through design and into construction, leading a $30+ million IMIT program: defining technology scope and budget, integrating IMIT and clinical technology requirements into design, and aligning technology procurement with the construction schedule.",
-            "*Our work on the Surrey project reflects what we bring to every owner: a clear, approved plan, from first concept through construction, for care that keeps pace with a growing region.*"
+            "The new Surrey Hospital and BC Cancer Centre in Cloverdale will comprise a 168-bed acute care hospital and integrated regional cancer centre serving one of British Columbia’s fastest-growing communities. Located within the traditional, ancestral and unceded shared territories of the Kwantlen, Katzie and Semiahmoo First Nations, the Fraser Health-led project is designed as a fully digital, all-electric facility.",
+            "Construction completion is expected in 2029, with first patients in 2030. The cancer centre forms part of the provincial cancer care infrastructure strategy.",
+            "J in Motion consultants provided senior owner-side leadership for the cancer centre scope, from project initiation and strategic development through business planning, design and construction.",
+            "**Governance & integrated delivery:** Established governance and organizational structures, mobilized multidisciplinary teams, and implemented executive reporting and project controls while aligning cancer care requirements with the wider hospital program.",
+            "**Planning & capital development:** Directed concept and business plan development, defined scope, capital budget and schedule, managed stakeholder engagement and design, and secured executive and government approvals.",
+            "**Digital & technology leadership:** Led a digital health and technology portfolio valued at more than $30 million, defining infrastructure strategy, scope and budget, integrating clinical and technology requirements into design, and coordinating procurement and delivery with the hospital construction schedule.",
+            "*Our work on the Surrey BC Cancer Centre illustrates J in Motion’s ability to coordinate complex interfaces between organizations, specialized clinical services and digital systems within an integrated capital development.*"
         ],
         "image": "/bc-cancer/cloverdale-2.avif",
         "galleryImages": [
@@ -361,14 +360,12 @@ export const projects = [
             "Research and clinical trials space"
         ],
         "scopeElements": [
-            "Strategic vision and concept plan",
-            "Business plan and government approval",
-            "Capital budget and schedule",
-            "Design management",
-            "IMIT from business case through construction"
+            "Governance & integrated delivery",
+            "Planning & capital development",
+            "Digital & technology leadership"
         ],
         "deliveryModel": "Design-build",
-        "projectValue": "$2.88B",
+        "projectValue": "$2.88B (overall hospital and cancer centre)",
         "yearLabel": "First Patients",
         "perspective": "Owner's side"
     },
@@ -378,20 +375,23 @@ export const projects = [
             "vision",
             "roadmap"
         ],
-        "title": "Burnaby Hospital and BC Cancer Centre (Phase 2)",
+        "title": "Burnaby Hospital and BC Cancer Centre — Phase 2",
         "categories": [
             "infrastructure"
         ],
         "client": "BC Cancer (PHSA), with Fraser Health",
         "city": "Burnaby",
         "country": "Canada",
-        "short_description": "Owner's-side leadership taking an integrated hospital and cancer centre expansion from vision to approval and design",
+        "short_description": "Advancing an integrated hospital and cancer centre investment from vision to approval and design.",
         "long_description": [
-            "Phase 2 of the Burnaby Hospital redevelopment is a $1.7 billion expansion, procured through an alliance model, combining a new inpatient tower with a new BC Cancer Centre. It sits within the traditional, ancestral and unceded territories of the Musqueam, Squamish and Tsleil-Waututh First Nations. The cancer centre was designed with 54 ambulatory care rooms, 31 chemotherapy chairs, space for five linear accelerators and two PET/CT scanners, an oncology pharmacy and research space. In 2026, the province re-paced the project into phases. The first phase, emergency and surgical upgrades, is funded; the BC Cancer Centre scope has not yet been approved under the new phasing.",
-            "J in Motion consultants held senior leadership roles on the owner's team for the BC Cancer Centre, from initial vision through formal project approvals (2023) and design.",
-            "**Planning and business development:** provided overall strategic and project leadership for the BC Cancer Burnaby initiative, ensuring alignment with organizational priorities and provincial healthcare objectives: leading business and concept planning, developing the investment case and capital budget, defining the scope and schedule, managing design on the owner's behalf, and overseeing formal project approvals.",
-            "**IMIT leadership:** led the owner's BC Cancer technology planning from business case through design and procurement, leading a $30 million IMIT program: defining technology scope and budget, and integrating IMIT and clinical technology requirements, including radiation therapy and imaging systems, into design.",
-            "*Our work on Burnaby reflects what we bring to every owner: a strong, well-defined foundation that can adapt as priorities change.*"
+            "Phase 2 of the Burnaby Hospital redevelopment was conceived to integrate a new inpatient tower with a regional BC Cancer Centre. Situated within the traditional, ancestral and unceded territories of the Musqueam, Squamish and Tsleil-Waututh First Nations, the cancer centre was designed with 54 ambulatory care rooms, 31 chemotherapy chairs, space for five linear accelerators and two PET/CT scanners, an oncology pharmacy and dedicated research space.",
+            "The cancer centre was identified as a priority within the provincial cancer care infrastructure strategy.",
+            "J in Motion consultants provided strategic and executive-level project leadership for the cancer centre from initial vision through formal approvals in 2023 and subsequent design development.",
+            "**Project initiation & governance:** Established the mandate and governance framework, assembled multidisciplinary teams, and developed executive reporting, risk management and accountability processes.",
+            "**Business planning & design:** Led concept and business planning, developed the investment case, defined scope, capital budget and implementation schedule, and managed design and approval processes.",
+            "**Digital & technology leadership:** Directed the $30 million digital health and technology program, defining requirements and procurement strategies and integrating oncology, radiation therapy and diagnostic imaging systems into facility design.",
+            "**Project status:** In 2026, the province restructured delivery into phases. Initial emergency and surgical upgrades are funded; the cancer centre remains subject to approval under the revised implementation strategy.",
+            "*Our work on BC Cancer Burnaby demonstrates the value of rigorous investment planning and design development in establishing a foundation that can adapt as healthcare priorities evolve.*"
         ],
         "image": "/bc-cancer/burnaby.avif",
         "galleryImages": [],
@@ -401,119 +401,147 @@ export const projects = [
             "2 PET/CT scanners"
         ],
         "scopeElements": [
-            "Vision to formal approval",
-            "Business and concept planning",
-            "Investment case and budget",
-            "Design management",
-            "IMIT from business case through design"
+            "Project initiation & governance",
+            "Business planning & design",
+            "Digital & technology leadership"
         ],
         "deliveryModel": "Alliance",
-        "projectValue": "$1.7B (Phase 2)",
-        "status": "Re-paced in 2026; BC Cancer scope not yet approved",
+        "projectValue": "$1.7B (original Phase 2 program)",
+        "status": "In 2026, the province restructured delivery into phases. Initial emergency and surgical upgrades are funded; the cancer centre remains subject to approval under the revised implementation strategy.",
         "perspective": "Owner's side"
     },
     {
-        id: 'provincial-radiology-pacs',
-        methodologyStages: ['vision', 'roadmap', 'implement', 'realize', 'celebrate'],
-        title: 'Provincial Radiology Imaging',
-        categories: ['digital'],
-        year: '2019',
-        client: 'Provincial Health Services Authority\nVancouver Coastal Health Authority\nProvidence Healthcare',
-        city: 'Vancouver',
-        country: 'Canada',
-        short_description: 'Restoring control, transparency and momentum across two at-risk radiology technology programs.',
-        long_description: [
-            'The Provincial Radiology Imaging PACS Connecting DI initiative was a province-wide program delivered in partnership with the Ministry of Health and Canada Health Infoway. Its mandate was to replace critical radiology software across Vancouver-area health regions and implement a Provincial Diagnostic Imaging Repository.',
-            'Running concurrently, the PACS Stabilization Program upgraded legacy Intelerad, Agfa and Philips software and supporting hardware across seven acute-care hospitals representing more than 2,100 beds.',
-            'The programs involved complex technology integration across clinical and enterprise systems, medical imaging equipment, hospital infrastructure and multiple vendor platforms. Delivery also required careful coordination with radiologists and clinical teams to protect physician workflows and maintain the availability of systems essential to patient diagnosis and care.',
-            'With both programs escalated and at risk of failure, J in Motion provided the leadership and delivery structure required to restore control, transparency and momentum.'
+        "id": "provincial-radiology-pacs",
+        "methodologyStages": [
+            "vision",
+            "roadmap",
+            "implement",
+            "realize",
+            "celebrate"
         ],
-        image: '/radiology/radiology-service.jpg',
-        features: [
-            'Province-wide diagnostic imaging initiative',
-            'Provincial Diagnostic Imaging Repository',
-            'Seven acute-care hospitals',
-            'More than 2,100 beds',
-            'Intelerad, Agfa and Philips platforms',
-            'Clinical and enterprise technology integration'
+        "title": "Provincial Diagnostic Imaging Program",
+        "categories": [
+            "digital"
         ],
-        scopeElements: [
-            'Reporting on risks and decisions',
-            'Funding approvals',
-            'Specialist recruitment',
-            'Radiology roadmap and health-region Board approval',
-            'Oversight of mission-critical system stability and readiness'
+        "year": "2019",
+        "client": "Provincial Health Services Authority\nVancouver Coastal Health Authority\nProvidence Healthcare",
+        "city": "British Columbia",
+        "country": "Canada",
+        "short_description": "Restoring direction and accountability to two critical, at-risk digital health initiatives.",
+        "long_description": [
+            "The Provincial Diagnostic Imaging Program comprised two concurrent initiatives. Delivered in partnership with the Ministry of Health and Canada Health Infoway, Connecting Diagnostic Imaging involved replacing radiology software across Vancouver-area health authorities and establishing a Provincial Diagnostic Imaging Repository.",
+            "The concurrent Picture Archiving and Communication System (PACS) Stabilization Program involved upgrading legacy software and infrastructure across seven acute care hospitals representing more than 2,100 inpatient beds.",
+            "With both programs escalated and at significant risk of failure, J in Motion provided strategic leadership and program recovery expertise to restore control, transparency and delivery confidence.",
+            "**Program recovery & governance:** Restructured governance, clarified roles and accountabilities, strengthened executive reporting and developed integrated implementation schedules.",
+            "**Digital integration & delivery:** Coordinated clinical, technical and vendor teams, addressed complex system integration requirements and managed interdependencies and delivery risks.",
+            "**Clinical continuity:** Worked with radiologists, clinical leaders and technology partners to align implementation with clinical workflows and operational requirements, prioritizing continuity of diagnostic services.",
+            "*Our work on the Provincial Diagnostic Imaging Program demonstrates how J in Motion helps owners regain control of complex digital initiatives while keeping patient care at the centre of delivery decisions.*"
         ],
-        galleryLayout: 'logos',
-        galleryImages: [
-            '/radiology/intelerad-logo.png',
-            '/radiology/960px-Agfa_logo.svg.webp',
-            '/radiology/philips-logo.png'
+        "image": "/radiology/radiology-service.jpg",
+        "features": [
+            "Province-wide diagnostic imaging initiative",
+            "Provincial Diagnostic Imaging Repository",
+            "Seven acute-care hospitals",
+            "More than 2,100 beds",
+            "Intelerad, Agfa and Philips platforms",
+            "Clinical and enterprise technology integration"
         ],
-        galleryImageAlts: ['Intelerad', 'Agfa', 'Philips']
-    },
-    {
-        id: 'csrc',
-        methodologyStages: ['vision', 'roadmap'],
-        title: 'Clinical Support and Research Centre',
-        categories: ['infrastructure', 'advisory'],
-        client: 'Providence Health Care',
-        city: 'Vancouver',
-        country: 'Canada',
-        short_description: 'Strategic planning and project leadership for a new hub connecting research, clinical services and innovation on the Jim Pattison Medical Campus.',
-        long_description: [
-            'Providence Health Care is developing the Clinical Support and Research Centre (CSRC), a state-of-the-art research, technology and medical complex beside the new St. Paul’s Hospital on the Jim Pattison Medical Campus in Vancouver. The 12-storey facility will span 34,400 square metres (370,000 square feet) and connect directly to the hospital by skybridge.',
-            'At its heart will be an Innovation Centre, with a floor dedicated to collaboration, invention and dynamic events. The CSRC will bring together specialty medical services, physician workspace and exam rooms; extensive research facilities, including wet labs, dry labs and biobanks; corporate services; and a 49-space childcare centre.',
-            'The centre will connect patients, physicians, researchers and academic partners to develop sustainable solutions to global health and well-being challenges. Infrastructure for emerging technologies, including 3D bioprinting, research data and analytics, will support medical discovery and attract leading care providers, scientists and industry partners to B.C.’s life sciences community.',
-            'J in Motion provided strategic planning and project leadership, leading the development of the Development Plan, Concept Plan and Business Plan. This work established the strategic vision, project scope, functional requirements and business rationale to advance the initiative.',
-            'We translated Providence’s clinical, research and innovation objectives into an integrated facility concept, aligned stakeholder needs with organizational priorities, and developed the planning and business framework to support project approval and implementation. This foundation supports closer integration of research, innovation and patient care.'
+        "scopeElements": [
+            "Program recovery & governance",
+            "Digital integration & delivery",
+            "Clinical continuity"
         ],
-        // Replace with a CSRC project image when available.
-        image: '/CSRC/CSRC-wide.jpeg',
-        galleryImages: ['/CSRC/CSRC-day.jpg', '/CSRC/CSRC.jpg'],
-        features: [
-            '12-storey research, technology and medical complex',
-            '34,400 m² / 370,000 sq. ft.',
-            'Direct skybridge to St. Paul’s Hospital',
-            'Innovation Centre and collaboration space',
-            'Specialty medical services and physician workspace',
-            'Wet labs, dry labs and biobanks',
-            'Corporate services space',
-            '49-space childcare centre'
+        "galleryLayout": "logos",
+        "galleryImages": [
+            "/radiology/intelerad-logo.png",
+            "/radiology/960px-Agfa_logo.svg.webp",
+            "/radiology/philips-logo.png"
         ],
-        scopeElements: [
-            'Vision',
-            'Scope',
-            'Funding strategies',
-            'City engagement'
+        "galleryImageAlts": [
+            "Intelerad",
+            "Agfa",
+            "Philips"
         ]
     },
     {
-        id: 'electronic-medical-record',
-        methodologyStages: ['vision', 'roadmap', 'implement', 'realize', 'celebrate'],
-        title: 'Electronic Medical Record',
-        categories: ['digital'],
-        year: '2011',
-        client: 'Fraser Health Authority',
-        country: 'Canada',
-        short_description: 'Digital project and change leadership for the transition from paper charts to an integrated electronic medical record at the Jim Pattison Outpatient Care and Surgery Centre.',
-        long_description: [
-            "The Jim Pattison Outpatient Care and Surgery Centre was the first facility of its kind in Fraser Health and opened in summer 2011. The centre brought together a comprehensive range of scheduled outpatient services, including day surgery, diagnostic services and specialized health clinics.",
-            "As part of the facility opening, clinical programs transitioned from paper medical charts to a fully electronic medical record integrated with the hospital Admission, Discharge and Transfer system. This significant clinical and operational change required thoughtful leadership and collaboration across technology, physician workflows, patient care processes, new facility design and organizational readiness.",
-            "J in Motion provided digital project and change leadership from early planning through implementation, supporting clinical teams as they prepared for a fully electronic medical record at their new clinic and a new way of delivering care.",
-            "**Project and change leadership included:**\n- In collaboration with physician, facility and technology leadership, developed the end-to-end approach for technology implementation, including stakeholder engagement, requirements gathering, business case development, planning, testing, training, piloting and go-live.\n- Led complex project delivery and managed an integrated schedule connecting technology, clinical operations, facility readiness, training and implementation activities.\n- Designed and led patient and provider journey mapping to identify workflow challenges, dependencies and opportunities in collaboration with clinical leaders and key stakeholders.\n- Directed the transition from paper medical charts to a fully electronic medical record integrated with the hospital Admission, Discharge and Transfer system.\n- Applied structured project and change management methods to assess operational impacts, evaluate readiness, identify key stakeholders and support adoption across clinical programs.\n- Partnered with leadership to build visible sponsorship, strengthen staff engagement and prepare teams for new technology, workflows and models of care."
+        "id": "csrc",
+        "methodologyStages": [
+            "vision",
+            "roadmap"
         ],
-        image: '/emr/emr.jpg',
-        // galleryImages: [
-        //     '/emr/emr-2.jpg',
-        //     '/emr/emr-3.svg'
-        // ],
-        features: [],
-        scopeElements: [
-            'Electronic Medical Record',
-            'Complex Integrations',
-            'Patient Journey Mapping'
+        "title": "Clinical Support and Research Centre",
+        "categories": [
+            "infrastructure",
+            "advisory"
+        ],
+        "client": "Providence Health Care",
+        "city": "Vancouver",
+        "country": "Canada",
+        "short_description": "Strategic development of an integrated facility for clinical care, research and innovation.",
+        "long_description": [
+            "Providence Health Care’s Clinical Support and Research Centre (CSRC) is a 12-storey research, clinical and innovation development on the Jim Pattison Medical Campus, adjacent to the New St. Paul’s Hospital and connected to it by skybridge.",
+            "The facility is designed to bring together specialty clinical services, research laboratories, biobanks, physician workspace, corporate services and a 49-space childcare centre, strengthening collaboration across healthcare, academia and industry.",
+            "J in Motion provided strategic planning and owner-side project leadership, advancing the initiative from the initial vision and development strategy through comprehensive business planning.",
+            "**Project initiation & governance:** Established the mandate and vision, developed the organizational and governance framework, mobilized multidisciplinary teams and coordinated executive reporting and decision-making.",
+            "**Development & investment planning:** Led the Development Plan, Concept Plan and Business Plan, defining functional requirements, scope, capital investment requirements and implementation strategies.",
+            "**Stakeholder alignment:** Translated clinical, research, academic and innovation priorities into an integrated facility concept and a strategic business framework to support investment decisions and implementation.",
+            "*Our work on the CSRC reflects J in Motion’s ability to bring diverse institutional priorities together and translate them into a coherent development strategy that supports future collaboration.*"
+        ],
+        "image": "/CSRC/CSRC-wide.jpeg",
+        "galleryImages": [
+            "/CSRC/CSRC-day.jpg",
+            "/CSRC/CSRC.jpg"
+        ],
+        "features": [
+            "12-storey research, technology and medical complex",
+            "34,400 m² / 370,000 sq. ft.",
+            "Direct skybridge to St. Paul’s Hospital",
+            "Innovation Centre and collaboration space",
+            "Specialty medical services and physician workspace",
+            "Wet labs, dry labs and biobanks",
+            "Corporate services space",
+            "49-space childcare centre"
+        ],
+        "scopeElements": [
+            "Project initiation & governance",
+            "Development & investment planning",
+            "Stakeholder alignment"
         ]
+    },
+    {
+        "id": "electronic-medical-record",
+        "methodologyStages": [
+            "vision",
+            "roadmap",
+            "implement",
+            "realize",
+            "celebrate"
+        ],
+        "title": "Electronic Medical Record Transformation",
+        "categories": [
+            "digital"
+        ],
+        "year": "2011",
+        "client": "Fraser Health Authority",
+        "country": "Canada",
+        "short_description": "Leading digital and organizational change to enable new clinical workflows and models of care.",
+        "long_description": [
+            "Fraser Health’s Jim Pattison Outpatient Care and Surgery Centre opened in 2011, bringing together scheduled outpatient services, day surgery, diagnostic services and specialized clinical programs.",
+            "A central component of the opening was the transition from paper charts to a fully electronic medical record integrated with the hospital’s admission, discharge and transfer system. The change required coordination across clinical workflows, digital technology, facility readiness and patient care processes.",
+            "J in Motion provided digital project and change leadership from strategic planning and business case development through implementation and operational activation.",
+            "**Integrated project delivery:** Developed the implementation strategy, coordinated multidisciplinary teams and managed a schedule integrating technology, clinical operations, facility readiness and training.",
+            "**Clinical workflow & digital implementation:** Led patient and provider journey mapping, workflow redesign, requirements development, testing, piloting and go-live activities.",
+            "**Change leadership & adoption:** Worked with physician and executive leadership to assess organizational readiness, strengthen sponsorship and prepare clinical teams for new digital workflows and models of care.",
+            "*Our work on this transformation reinforces J in Motion’s understanding that digital success depends not simply on implementing a system, but on preparing people and clinical processes to use it effectively.*"
+        ],
+        "image": "/emr/emr.jpg",
+        "features": [],
+        "scopeElements": [
+            "Integrated project delivery",
+            "Clinical workflow & digital implementation",
+            "Change leadership & adoption"
+        ],
+        "city": "Surrey"
     },
     {
         id: 'provincial-emr-identity-management',
@@ -579,12 +607,14 @@ export const projects = [
 
 export const homePage = {
     hero: {
-        "title": "Your vision, in motion",
-        "subtitle": "Driving ambitious priorities forward through practical roadmaps, disciplined execution, and measurable outcomes.",
-        "btnPrimary": "Our Work",
-        "btnSecondary": "About Us",
+        "title": "Your vision, in motion.",
+        "subtitle": "Senior leadership for complex infrastructure, digital technology and transformation.",
+        "btnPrimary": "Explore our services",
+        "btnSecondary": "View projects",
         "bgImage": "/NSPH-rendering.jpg",
-        "bgAlt": "Hero Background"
+        "bgAlt": "Hero Background",
+        "primaryTo": "/services",
+        "secondaryTo": "/projects"
     },
     clients: {
         heading: 'Our Partners',
@@ -656,10 +686,11 @@ export const homePage = {
         ]
     },
     approach: {
-        "heading": "Driving Momentum Across Complex Projects",
+        "heading": "When the stakes are high",
         "paragraphs": [
-            "J in Motion is an infrastructure and technology advisory firm with a proven track record contributing to major public-sector programs representing more than $40 billion in capital infrastructure and enterprise technology portfolios across Canada.",
-            "For over 20 years, we have partnered with health authorities, municipalities, and provincial governments to navigate complex infrastructure, enterprise technology, and organizational transformation initiatives. We bring strategic clarity, practical roadmaps, and disciplined execution to ambitious programs—turning complex challenges into tangible progress and measurable outcomes."
+            "Owners need more than a strategy. They need experienced partners who can make it happen.",
+            "J in Motion is an infrastructure and technology advisory firm. We work alongside health organizations, governments, municipalities and public-sector entities to turn complex priorities into clear decisions, coordinated plans and successful delivery.",
+            "Our consultants bring firsthand owner-side leadership experience, with more than 20 years of experience partnering with public-sector organizations and collective experience contributing to programs representing more than $10 billion in capital infrastructure and enterprise technology portfolios across Canada."
         ],
         "image": "/CanadaHealthcareInnovationSummit2023-3.jpg",
         "imageAlt": "Studio Approach"
@@ -682,78 +713,100 @@ export const homePage = {
         ]
     },
     methodology: {
-        "heading": "From vision to realization.",
+        "heading": "From vision to results",
         "steps": [
             {
                 "number": "01",
                 "id": "vision",
                 "title": "Vision",
-                "description": "Establish direction and define ambition.",
+                "description": "Establish a shared direction.",
                 "icon": "target",
                 "items": [
                     "Research and site visits",
-                    "Industry best practices",
-                    "Executive and industry insights",
-                    "Strategic direction and executive briefing"
+                    "industry best practices",
+                    "executive and industry insights",
+                    "strategic direction and executive briefings"
                 ]
             },
             {
                 "number": "02",
                 "id": "roadmap",
                 "title": "Roadmap",
-                "description": "Translate ambition into a clear path forward.",
+                "description": "Turn ambition into a clear plan.",
                 "icon": "trending-up",
                 "items": [
                     "Strategic priorities and sequencing",
-                    "Timelines and milestones",
-                    "Critical path and dependencies",
-                    "Key decisions and approvals"
+                    "timelines and milestones",
+                    "critical dependencies",
+                    "key decisions and approvals"
                 ]
             },
             {
                 "number": "03",
                 "id": "implement",
                 "title": "Mobilize",
-                "description": "Establish the foundations for successful delivery.",
+                "description": "Put the right foundations in place.",
                 "icon": "grid",
                 "items": [
                     "Project planning",
-                    "Governance and resourcing",
-                    "Budget and risk management",
-                    "Performance and reporting frameworks"
+                    "governance and resourcing",
+                    "budget and risk management",
+                    "performance and reporting frameworks"
                 ]
             },
             {
                 "number": "04",
                 "id": "realize",
                 "title": "Deliver",
-                "description": "Drive execution with focus and discipline.",
+                "description": "Lead execution with focus and discipline.",
                 "icon": "arrow-right",
                 "items": [
                     "Project and program leadership",
-                    "Issue and risk resolution",
-                    "Strategic decision support",
-                    "Execution and performance oversight"
+                    "issue and risk resolution",
+                    "strategic decision support",
+                    "delivery and performance oversight"
                 ]
             },
             {
                 "number": "05",
                 "id": "celebrate",
                 "title": "Celebrate",
-                "description": "Demonstrate impact and recognize achievement.",
+                "description": "Demonstrate results and recognize contributions.",
                 "icon": "star",
                 "items": [
                     "Project closeout and transition",
-                    "Outcome measurement and benefits realization",
-                    "Lessons learned and continuous improvement",
-                    "Team recognition and celebration"
+                    "benefits realization and outcome measurement",
+                    "lessons learned",
+                    "team recognition and celebration"
                 ]
             }
-        ]
+        ],
+        "introduction": "Every engagement is different. We work with you to identify what is needed, establish a practical path forward and build the conditions for successful delivery. Our five-stage approach can support an entire project lifecycle or a specific challenge within it.",
+        "closing": "We work with your team to build confidence, sustain momentum and deliver meaningful results."
+    },
+    help: {
+        "heading": "How we can help",
+        "items": [
+            {
+                "title": "Capital Infrastructure",
+                "description": "Advance capital investments from strategic planning and business case development through procurement, construction and operational readiness."
+            },
+            {
+                "title": "Digital & Enterprise Technology",
+                "description": "Align digital investment, infrastructure, systems and people to deliver technology that supports effective operations."
+            },
+            {
+                "title": "Advisory",
+                "description": "Make informed decisions, establish a clear direction, mobilize teams or recover a complex program that has lost momentum."
+            }
+        ],
+        "whyHeading": "Why J in Motion",
+        "whyDescription": "We have been in the owner’s seat. We understand the pressures of executive decision-making, the importance of public accountability and the practical challenges of delivering complex projects. We bring senior expertise, candid advice and hands-on leadership to the work that matters most to you."
     },
     portfolio: {
-        heading: 'Selected Projects',
-        viewMoreText: 'View more projects',
+        heading: "Projects",
+        viewMoreText: "View more projects",
+        featuredIds: ["st-pauls", "dawson-creek", "bc-childrens", "stanton"],
         projects
     }
 };
@@ -765,22 +818,21 @@ export const aboutPage = {
         bgAlt: 'A team in red shirts working together in a hospital technology operations room'
     },
     content: {
-        "heading": "Building Momentum. Delivering Results.",
+        "heading": "Experience on your side of the table",
         "paragraphs": [
-            "J in Motion is a collective of senior consultants specializing in complex capital infrastructure and enterprise technology initiatives from the owner’s perspective.",
-            "We partner with health authorities, governments and public-sector organizations to move ambitious projects from initial vision to operational reality—from shaping strategy and developing business cases to leading procurement, overseeing delivery, and preparing people, technology and facilities for opening day.",
-            "Our consultants have held senior leadership roles within owner organizations on some of Western Canada’s largest healthcare infrastructure projects, including the New St. Paul’s Hospital, BC Children’s and Women’s Hospital, BC Cancer facilities, Stanton Territorial Hospital and Dawson Creek & District Hospital.",
-            "Together, we bring firsthand experience and complementary expertise across the full project lifecycle:"
+            "J in Motion is a collective of senior consultants who have led complex capital infrastructure and enterprise technology initiatives from the owner’s perspective. We partner with organizations to move projects from initial vision to operational reality, combining strategic advice with practical delivery expertise.",
+            "Our consultants have held senior leadership roles on major healthcare infrastructure programs, including the New St. Paul’s Hospital, BC Children’s and BC Women’s Hospital Redevelopment and BC Cancer facilities. Our experience also encompasses Stanton and Dawson Creek hospital projects.",
+            "We bring complementary expertise across the full project lifecycle:"
         ],
         "lifecycle": [
             {
-                "title": "Strategic visioning and master planning"
+                "title": "Strategic planning"
             },
             {
-                "title": "Concept planning and business case development"
+                "title": "Investment decisions"
             },
             {
-                "title": "Project governance and delivery strategy"
+                "title": "Governance"
             },
             {
                 "title": "Procurement and commercial management"
@@ -789,16 +841,16 @@ export const aboutPage = {
                 "title": "Design and construction oversight"
             },
             {
-                "title": "Enterprise technology and digital integration"
+                "title": "Digital integration"
             },
             {
-                "title": "Organizational change and transformation"
+                "title": "Organizational transformation"
             },
             {
-                "title": "Operational readiness, activation and transition"
+                "title": "Operational activation"
             }
         ],
-        "closing": "We understand the complexities, responsibilities and decisions that owners face because we have been on their side of the table."
+        "closing": "We understand how these disciplines intersect and where decisions can affect the success of an entire program."
     },
     stats: [
         {
@@ -806,39 +858,36 @@ export const aboutPage = {
             "label": "Years of Collective Senior Leadership Experience"
         },
         {
-            "value": "50+",
-            "label": "Concurrent Projects Led Within a Single Integrated Portfolio"
-        },
-        {
-            "value": "$40B+",
+            "value": "$10B+",
             "label": "Combined Value of Major Programs Supported"
         },
         {
-            "value": "$450M",
-            "label": "Technology Portfolio Led"
+            "value": "$590M+",
+            "label": "Digital and Technology Portfolio Led"
         }
     ],
     guidingPrinciples: {
         "heading": "Core Values",
         "principles": [
             {
-                "title": "Lead with Honesty.",
-                "description": "We give owners the full picture—the good news and the difficult news—as soon as we know it. Candid advice, sound judgment and transparent reporting are how we build trust and keep projects moving in the right direction."
+                "title": "Lead with Honesty",
+                "description": "We provide candid advice and transparent reporting, including difficult news, so owners can make informed decisions with confidence."
             },
             {
-                "title": "Drive It Together.",
-                "description": "We bring energy, focus and persistence to complex work, working alongside our clients, partners and project teams. Meaningful progress comes from shared purpose, collective accountability and breaking down silos."
+                "title": "Drive It Together",
+                "description": "We work alongside clients, partners and project teams to break down silos, align priorities and build shared accountability. Progress is a collective achievement."
             },
             {
                 "title": "Be Kind. Celebrate Often.",
-                "description": "We treat people with respect and kindness, especially when the pressure is on. Major projects take years. We recognize the contributions, achievements and milestones along the way, from the first idea to opening day and beyond."
+                "description": "We treat people with respect, especially under pressure. We recognize contributions and milestones throughout the journey, from first concept to opening day and beyond."
             }
         ],
-        "closing": "The result is owners who can make decisions with confidence, teams united by a shared purpose, and projects that deliver on their original vision—with people proud of what they accomplished together."
+        "closing": "Our aim is to leave owners positioned to make informed decisions, teams united around a shared purpose and projects equipped to deliver on their vision."
     },
     team: {
         heading: 'Meet the Team',
-        subtitle: 'The people behind J in Motion',
+        subtitle: "Senior leaders. Complementary expertise.",
+        introduction: "Our leadership team brings complementary experience in capital investment, digital delivery and organizational transformation. Together, we offer owners an integrated perspective from strategy through operational readiness.",
         bgImage: '/new-photos/construction.jpeg',
         bgAlt: 'A project team in safety equipment outside a hospital under construction',
         image: '/CanadaHealthcareInnovationSummit-4.jpg',
@@ -852,9 +901,9 @@ export const aboutPage = {
                 "image": "/profiles/jeannie_headshot.jpeg",
                 "alt": "Jeannie Gandham",
                 "bio": [
-                    "Jeannie Gandham is an executive project and program leader with more than 20 years of experience advancing complex healthcare infrastructure, digital and enterprise transformation, and organizational change initiatives.",
-                    "With an ability to bring structure and direction to complex environments, Jeannie translates ambitious strategies into actionable roadmaps. She works alongside executive teams to navigate competing priorities, mobilize resources and maintain momentum from early strategic planning and business case development through delivery, activation, go-live and stabilization.",
-                    "Her inclusive, direct and outcomes-focused leadership style fosters shared accountability, strengthens organizational capability and builds the confidence teams need to deliver lasting results."
+                    "Jeannie is an executive project and program leader with more than 20 years of experience advancing healthcare infrastructure, digital and enterprise transformation, and organizational change initiatives.",
+                    "She specializes in turning ambitious strategies into practical roadmaps, establishing delivery priorities and bringing teams together to navigate complex, interdependent programs. Her experience spans strategic planning and business case development through implementation, activation, go-live and stabilization.",
+                    "Jeannie brings an inclusive, direct and outcomes-focused leadership style, helping executive teams build shared accountability, strengthen organizational capability and sustain momentum through change."
                 ],
                 "expertise": [
                     "Complex program leadership",
@@ -896,9 +945,9 @@ export const aboutPage = {
                 "image": "/profiles/gina_headshot_bg_change.jpg",
                 "alt": "Gina Pisoni",
                 "bio": [
-                    "Gina Pisoni is an executive technology and capital project leader with more than 15 years of experience delivering major healthcare redevelopments and digital modernization programs.",
-                    "Gina specializes in bringing together the technology, infrastructure and operational components of complex capital investments. Working closely with health authority executives, clinicians and multidisciplinary delivery teams, she connects business case commitments with the practical requirements of design, construction, implementation and operational readiness.",
-                    "She excels at building high-performing teams, creating effective delivery structures and coordinating complex, interdependent workstreams. Her focus is on ensuring that technology and facilities come together as intended, ready to support the people who deliver and receive care."
+                    "Gina is an executive technology and capital project leader with more than 15 years of experience delivering major healthcare redevelopments and digital modernization programs.",
+                    "She specializes in integrating digital systems, infrastructure and operational requirements within complex capital investments. Working with executives, clinicians and delivery teams, she connects business case commitments with design, construction, implementation and readiness.",
+                    "Gina builds effective delivery teams and coordinates interdependent workstreams, focusing on ensuring technology and facilities are ready to support the people who deliver and receive care."
                 ],
                 "expertise": [
                     "Executive leadership & governance",
@@ -940,9 +989,9 @@ export const aboutPage = {
                 "image": "/elee.jpg",
                 "alt": "Eleanor Lee",
                 "bio": [
-                    "Eleanor Lee is an infrastructure development and healthcare executive with more than 20 years of experience shaping and advancing major public-sector capital investments, including some of British Columbia’s most significant infrastructure programs.",
-                    "Her experience encompasses strategic infrastructure planning, investment strategy, concept and business case development, financing, procurement and project delivery. She brings a comprehensive understanding of Canada's major procurement and delivery models, including Design-Build, Design-Build-Finance, Alliance, Construction Management and Public-Private Partnerships.",
-                    "As a former healthcare executive, Eleanor brings an owner’s perspective to strategic advisory, board governance and government relations. She helps organizations navigate complex investment decisions, reconcile competing priorities and establish the strategic, financial and governance foundations necessary to move ambitious infrastructure initiatives from concept to completion."
+                    "Eleanor is an infrastructure development and healthcare executive with more than 20 years of experience shaping and advancing major public-sector capital investments, including some of British Columbia’s largest infrastructure programs.",
+                    "Her expertise spans strategic infrastructure planning, investment strategy, concept and business case development, financing, procurement and project delivery. She brings extensive knowledge of Canadian delivery models, including Design-Build, Design-Build-Finance, Alliance, Construction Management and Public-Private Partnerships.",
+                    "As a former healthcare executive, Eleanor brings an owner’s perspective to strategic advisory, board governance and government relations, helping organizations establish the strategic, financial and governance foundations for major investment decisions and successful delivery."
                 ],
                 "expertise": [
                     "Executive advisory & governance",
@@ -1043,11 +1092,12 @@ export const getProjectsByCategory = (categoryId) => getProjectCategory(category
 
 export const projectsPage = {
     hero: {
-        title: 'Projects',
-        subtitle: 'Two Decades of Proven Delivery',
-        bgImage: '/new-photos/interior.jpg',
-        bgAlt: 'Projects Hero'
+        "title": "Projects",
+        "subtitle": "Experience that makes a difference to your project.",
+        "bgImage": "/new-photos/interior.jpg",
+        "bgAlt": "Projects Hero"
     },
+    introduction: "Our portfolio brings together the experience of J in Motion consultants in both senior owner-side leadership roles and direct advisory engagements. From major hospital redevelopments and provincial infrastructure strategies to digital transformation and operational readiness, these projects illustrate how we help owners make complex decisions, align partners and advance delivery.",
     projects
 };
 
@@ -1056,70 +1106,72 @@ export const getProjectData = (id) => projectDatabase.get(id);
 export const servicesPage = {
     "hero": {
         "title": "Our Services",
-        "subtitle": "We work alongside owners as an extension of their teams, bringing strategic insight, practical expertise and hands-on leadership to complex infrastructure, enterprise technology and organizational transformation initiatives.",
+        "subtitle": "Expertise where you need it most",
         "bgImage": "/new-photos/teck-wide.avif",
         "bgAlt": "Services Background"
     },
     "intro": {
-        "heading": "What We Do",
-        "description": "We turn complex strategic visions into high-performing physical and digital reality, bringing over two decades of capital delivery leadership to every stage of your project."
+        "description": "We work as an extension of your team, bringing senior leadership, independent judgment and hands-on expertise to an entire program or a specific phase, decision or delivery challenge."
     },
     "categories": [
         {
             "id": "infrastructure",
             "title": "Capital Infrastructure",
             "icon": "building",
-            "description": "We provide owner-side leadership and strategic advisory services across the full capital project lifecycle—from initial vision and investment decisions through planning, procurement, design, construction and operational readiness.\n\nWe bring together people, processes and decisions to navigate complexity, maintain momentum and deliver infrastructure that meets the owner's strategic, financial and operational objectives.",
+            "description": "We help owners define, approve and deliver capital projects that meet strategic, financial and operational objectives. Our experience spans the full lifecycle, including the transition from construction to operations.",
             "servicesIncludeLabel": "Our infrastructure services include:",
             "items": [
                 "Strategic visioning and master planning",
-                "Project definition, concept planning and business case development",
-                "Governance, delivery strategy and integrated project planning",
+                "Project definition, concept plans and business cases",
+                "Governance, delivery strategy and integrated planning",
                 "Procurement, commercial and contract management",
                 "Design management and construction oversight",
                 "Project controls, risk and performance management",
                 "Clinical and operational planning",
-                "Operational readiness, activation and transition",
-                "Opening, stabilization and project closeout"
+                "Readiness, activation, transition and closeout"
             ]
         },
         {
             "id": "digital",
             "title": "Digital & Enterprise Technology",
             "icon": "cpu",
-            "description": "We lead complex enterprise technology and digital modernization programs on behalf of owners, aligning technology investments with organizational priorities, infrastructure and operational needs.\n\nFrom strategy and planning through implementation and go-live, we bring together systems, equipment, workflows and people to ensure technology enables effective operations.",
+            "description": "We lead complex technology investments from strategy through implementation and go-live, aligning enterprise systems, equipment, facilities and workflows with organizational needs.",
             "servicesIncludeLabel": "Our digital services include:",
             "items": [
-                "Digital strategy and technology investment planning",
-                "Enterprise technology portfolio and program leadership",
-                "Smart hospital and intelligent building planning",
-                "Technology requirements and procurement",
-                "Systems integration and implementation oversight",
+                "Digital strategy and investment planning",
+                "Enterprise technology portfolio leadership",
+                "Smart hospitals and intelligent buildings",
+                "Requirements and procurement",
+                "Systems integration and implementation",
                 "Testing, training and operational readiness",
-                "Go-live, command centre and stabilization",
-                "Transition and handover to operations"
+                "Go-live, command centres and stabilization",
+                "Transition and handover"
             ]
         },
         {
             "id": "advisory",
             "title": "Advisory",
             "icon": "compass",
-            "description": "We help leaders navigate complexity, make informed decisions and move ambitious initiatives forward. Drawing on firsthand senior leadership experience, we bring fresh perspectives, independent judgment and practical solutions to organizational and project challenges.\n\nWhether establishing a new direction, transforming an organization or recovering a project that has lost momentum, we bridge the gap between strategy and execution.",
+            "description": "We help executive teams make difficult decisions, establish a clear direction and regain momentum when projects or organizations face uncertainty. Our advice is grounded in firsthand leadership experience.",
             "servicesIncludeLabel": "Our advisory services include:",
             "items": [
                 "Executive and strategic advisory",
-                "Strategic visioning and organizational planning",
-                "Research, benchmarking and best-practice review",
+                "Organizational planning",
+                "Research and benchmarking",
                 "Options analysis and decision support",
                 "Governance and delivery models",
-                "Program roadmaps and mobilization",
-                "Project assessment, recovery and issue resolution",
-                "Stakeholder engagement and alignment",
+                "Roadmaps and mobilization",
+                "Project assessment and recovery",
+                "Stakeholder alignment",
                 "Organizational transformation and change leadership",
                 "Benefits realization and outcome measurement"
             ]
         }
-    ]
+    ],
+    "cta": {
+        "label": "Have a complex project or decision ahead?",
+        "description": "Get in touch to discuss how we can support your team."
+    }
 };
 // List conferences, workshops, presentations, etc.
 export const outreachPage = {

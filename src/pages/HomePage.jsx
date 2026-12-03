@@ -7,6 +7,8 @@ import { homePage } from '../data/siteContent';
 
 const HomePage = ({ onContactClick }) => {
     useEffect(() => { document.title = 'Home | J in Motion'; }, []);
+    const featuredProjects = (homePage.portfolio.featuredIds || homePage.portfolio.projects.map(({ id }) => id))
+        .map((id) => homePage.portfolio.projects.find((project) => project.id === id)).filter(Boolean).slice(0, 4);
 
     return (
         <div className="home-page">
@@ -27,8 +29,8 @@ const HomePage = ({ onContactClick }) => {
                             {homePage.hero.subtitle}
                         </p>
                         <div style={{ display: 'flex', gap: '16px', flexWrap: 'wrap' }}>
-                            <Link to="/projects" className="btn-primary" style={{ backgroundColor: 'var(--accent-green)', color: 'var(--text-light-primary)', padding: '16px 32px', borderRadius: 'var(--radius-pill)', textDecoration: 'none', fontWeight: 600, transition: 'background var(--transition-fast)' }}>{homePage.hero.btnPrimary}</Link>
-                            <Link to="/about" className="btn-secondary" style={{ backgroundColor: 'transparent', color: 'var(--text-light-primary)', padding: '16px 32px', borderRadius: 'var(--radius-pill)', textDecoration: 'none', fontWeight: 600, border: '1px solid var(--border-dark)', transition: 'background var(--transition-fast)' }}>{homePage.hero.btnSecondary}</Link>
+                            <Link to={homePage.hero.primaryTo || '/projects'} className="btn-primary" style={{ backgroundColor: 'var(--accent-green)', color: 'var(--text-light-primary)', padding: '16px 32px', borderRadius: 'var(--radius-pill)', textDecoration: 'none', fontWeight: 600, transition: 'background var(--transition-fast)' }}>{homePage.hero.btnPrimary}</Link>
+                            <Link to={homePage.hero.secondaryTo || '/about'} className="btn-secondary" style={{ backgroundColor: 'transparent', color: 'var(--text-light-primary)', padding: '16px 32px', borderRadius: 'var(--radius-pill)', textDecoration: 'none', fontWeight: 600, border: '1px solid var(--border-dark)', transition: 'background var(--transition-fast)' }}>{homePage.hero.btnSecondary}</Link>
                         </div>
                     </div>
                 </div>
@@ -41,12 +43,11 @@ const HomePage = ({ onContactClick }) => {
                     <div style={{ display: 'flex', gap: '48px', alignItems: 'center', flexWrap: 'wrap' }}>
                         <div style={{ flex: 1, minWidth: '300px' }}>
                             <h2 className="heading-accent" style={{ fontFamily: 'var(--font-heading)', fontSize: '2.5rem', color: 'var(--text-dark-primary)', margin: '0 0 24px 0', lineHeight: 1.2 }}>{homePage.approach.heading}</h2>
-                            <p style={{ color: 'var(--text-dark-secondary)', fontSize: '1.125rem', lineHeight: 1.7, marginBottom: '24px' }}>
-                                {homePage.approach.paragraphs[0]}
-                            </p>
-                            <p style={{ color: 'var(--text-dark-secondary)', fontSize: '1.125rem', lineHeight: 1.7, margin: 0 }}>
-                                {homePage.approach.paragraphs[1]}
-                            </p>
+                            {homePage.approach.paragraphs.map((paragraph, index) => (
+                                <p key={index} style={{ color: 'var(--text-dark-secondary)', fontSize: '1.125rem', lineHeight: 1.7, margin: index === homePage.approach.paragraphs.length - 1 ? 0 : '0 0 24px' }}>
+                                    {paragraph}
+                                </p>
+                            ))}
                         </div>
                         <div style={{ flex: 1, minWidth: '300px' }}>
                             <img
@@ -75,6 +76,24 @@ const HomePage = ({ onContactClick }) => {
                 </div>
             </section>
 
+            <section className="section-light home-help-section">
+                <div className="container">
+                    <h2>{homePage.help.heading}</h2>
+                    <div className="home-help-grid">
+                        {homePage.help.items.map((item) => (
+                            <article key={item.title}>
+                                <h3><Link to="/services">{item.title}</Link></h3>
+                                <p>{item.description}</p>
+                            </article>
+                        ))}
+                    </div>
+                    <div className="home-why">
+                        <h2>{homePage.help.whyHeading}</h2>
+                        <p>{homePage.help.whyDescription}</p>
+                    </div>
+                </div>
+            </section>
+
             {/* The JiM Co Method Graphic Section */}
             <MethodologyGraphic />
 
@@ -84,7 +103,7 @@ const HomePage = ({ onContactClick }) => {
                     <h2 style={{ fontFamily: 'var(--font-heading)', fontSize: '2.5rem', color: 'var(--text-dark-primary)', margin: '0 0 40px 0' }}>{homePage.portfolio.heading}</h2>
 
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(250px, 1fr))', gap: '20px', marginTop: '40px' }}>
-                        {homePage.portfolio.projects.slice(0, 4).map((project) => (
+                        {featuredProjects.map((project) => (
                             <Link
                                 key={project.id}
                                 to={`/projects/${project.id}`}

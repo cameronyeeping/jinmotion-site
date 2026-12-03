@@ -119,6 +119,7 @@ const TeamPage = ({ onContactClick }) => {
             {/* Team Members Section */}
             <section style={{ padding: '80px 0', backgroundColor: 'var(--bg-light)' }}>
                 <div className="container" style={{ padding: '0 24px', maxWidth: '1200px', margin: '0 auto' }}>
+                    <p className="team-introduction">{aboutPage.team.introduction}</p>
                     <div style={{ display: 'flex', gap: '32px', flexWrap: 'wrap', justifyContent: 'center' }}>
                         {aboutPage.team.members.map((member) => (
                             <TeamMemberCard key={member.id} member={member} />

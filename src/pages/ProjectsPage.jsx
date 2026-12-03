@@ -117,6 +117,7 @@ export default function ProjectsPage({ onContactClick }) {
 
             <section className="section-light" style={{ padding: '5rem 0', backgroundColor: 'var(--bg-light, #F8F5F0)' }}>
                 <div className="container" style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 2rem' }}>
+                    <p className="projects-introduction">{projectsPage.introduction}</p>
                     <div className="project-category-filters" role="group" aria-label="Filter projects by category">
                         <button type="button" aria-pressed={!activeCategory} onClick={() => selectCategory(null)}>All projects</button>
                         {projectCategories.map((category) => (

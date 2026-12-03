@@ -62,7 +62,7 @@ const AboutPage = ({ onContactClick }) => {
                     </div>
 
                     {/* Stats Section */}
-                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '32px', maxWidth: '600px', marginTop: '48px' }}>
+                    <div className="about-stats" aria-label="Experience at a glance">
                         {aboutPage.stats.map((stat, idx) => (
                             <div key={idx}>
                                 <div style={{ fontSize: '3rem', fontWeight: 800, color: 'var(--accent-green)', fontFamily: 'var(--font-heading)', lineHeight: 1 }}>{stat.value}</div>

@@ -63,6 +63,7 @@ export default function MethodologyGraphic({ compact = false, activeStages = [] 
             }}>
               {methodology.heading}
             </h2>
+            {methodology.introduction && <p className="methodology-introduction">{methodology.introduction}</p>}
           </div>
 
           {/* 5-Step Cards Container with responsive wrapping */}
@@ -169,6 +170,7 @@ export default function MethodologyGraphic({ compact = false, activeStages = [] 
               })}
             </div>
           </div>
+          {methodology.closing && <p className="methodology-closing">{methodology.closing}</p>}
 
         </div>
 

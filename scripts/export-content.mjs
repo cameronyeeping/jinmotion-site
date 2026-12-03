@@ -34,6 +34,7 @@ export function getContentRows() {
         add('Projects page', '', 'Project listing', `projectsPage.hero.${field}`, projectsPage.hero[field],
             field === 'bgAlt' ? 'Hero image description' : `Listing ${field}`);
     }
+    add('Projects page', '', 'Project listing', 'projectsPage.introduction', projectsPage.introduction, 'Portfolio introduction displayed above the project filters.');
     projectCategories.forEach((category, index) => {
         add('Project categories', '', category.label, `projectCategories[${index}].label`, category.label,
             `Display label for category ID "${category.id}". Used in filters, cards, and detail pages.`);

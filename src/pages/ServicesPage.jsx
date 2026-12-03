@@ -143,9 +143,10 @@ export default function ServicesPage({ onContactClick }) {
             {/* Detailed Service Cards */}
             <section style={{ padding: '80px 0', backgroundColor: 'var(--bg-light)' }}>
                 <div className="container" style={{ padding: '0 24px', maxWidth: '1200px', margin: '0 auto' }}>
+                    <p className="services-introduction">{servicesPage.intro.description}</p>
                     <div style={{
                         display: 'grid',
-                        gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
+                        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))',
                         gridTemplateRows: 'auto auto auto auto',
                         gap: '32px',
                         alignItems: 'stretch'
@@ -158,7 +159,7 @@ export default function ServicesPage({ onContactClick }) {
             </section>
 
             {/* CTA Banner */}
-            <CtaBanner onContactClick={onContactClick} />
+            <CtaBanner onContactClick={onContactClick} label={servicesPage.cta.label} description={servicesPage.cta.description} />
         </div>
     );
 }

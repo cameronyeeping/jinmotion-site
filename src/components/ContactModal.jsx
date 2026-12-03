@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { contactContent } from '../data/siteContent';
 import { X, Send, CheckCircle2, AlertCircle, Loader2 } from 'lucide-react';
 
 const encode = (data) => {
@@ -117,9 +118,10 @@ const ContactModal = ({ isOpen, onClose }) => {
           </div>
         ) : (
           <>
-            <h2>Get in Touch</h2>
+            <h2>{contactContent.heading}</h2>
+            <p>{contactContent.introduction}</p>
             <p>
-              We look forward to connecting with you. Email our office at{' '}
+              Email our office at{' '}
               <a href="mailto:jim@jinmotion.co" style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}>jim@jinmotion.co</a>
               {', call '}
               <a href="tel:+16045068638" style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}>604-506-8638</a>

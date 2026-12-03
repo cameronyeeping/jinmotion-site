@@ -42,8 +42,8 @@ try {
     }
   }
   const stPaulsHtml = render('/projects/st-pauls');
-  assert.ok(stPaulsHtml.includes('<strong>Business Planning &amp; Procurement:</strong>'));
-  assert.ok(stPaulsHtml.includes('<strong>Project &amp; Program Management:</strong>'));
+  assert.ok(stPaulsHtml.includes('<strong>Business planning &amp; procurement:</strong>'));
+  assert.ok(stPaulsHtml.includes('<strong>Project &amp; program leadership:</strong>'));
   assert.ok(!stPaulsHtml.includes('**'));
   assert.ok(stPaulsHtml.includes('<em>Our collective experience'));
   for (const { id: category } of projectCategories) {
@@ -112,16 +112,17 @@ try {
     assert.ok(!getTeamMember(id).experience.some((entry) => entry.projectId === 'bc-cancer'));
   }
   assert.equal(getProjectData('bc-cancer'), undefined);
+  assert.equal(getProjectData('bc-cancer-provincial-strategy'), undefined);
   for (const city of ['Kamloops', 'Nanaimo', 'Surrey', 'Burnaby']) {
     const project = getProjectData(`${city.toLowerCase()}-cancer-centre`);
     assert.deepEqual(project.categories, ['infrastructure']);
     assert.ok(project.deliveryModel && project.projectValue);
-    assert.ok(project.long_description.some((paragraph) => paragraph.includes('**IMIT leadership:**')));
+    assert.ok(project.long_description.some((paragraph) => paragraph.includes('**Digital & technology leadership:**')));
     assert.ok(render(`/projects/${project.id}`).includes(renderToString(createElement('p', null, project.long_description[0]))));
   }
   assert.equal(getProjectData('surrey-cancer-centre').year, '2030');
   const burnabyHtml = render('/projects/burnaby-cancer-centre');
-  assert.ok(burnabyHtml.includes('BC Cancer scope not yet approved'));
+  assert.ok(burnabyHtml.includes('cancer centre remains subject to approval'));
   assert.ok(!burnabyHtml.includes('Opening Year'));
   for (const id of ['st-pauls', 'surrey-cancer-centre', 'kamloops-cancer-centre', 'nanaimo-cancer-centre', 'burnaby-cancer-centre']) {
     const project = getProjectData(id);

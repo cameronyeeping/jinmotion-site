@@ -14,12 +14,12 @@ test('exports only project-page references with unique, traceable rows', () => {
     assert.equal(new Set(rows.map((row) => row[3])).size, rows.length);
     for (const row of rows) {
         assert.equal(row.length, headers.length);
-        assert.match(row[3], /^(projects\[\d+\]\.|projectsPage\.hero\.|projectCategories\[\d+\]\.label$)/);
+        assert.match(row[3], /^(projects\[\d+\]\.|projectsPage\.(hero\.|introduction$)|projectCategories\[\d+\]\.label$)/);
         assert.doesNotMatch(row[3], /\.(image|galleryImages|location|id|bgImage)(\[|$)/);
         assert.doesNotMatch(row[3], /\.(long_description|features|scopeElements)\[/);
         assert.equal(row[5], '');
     }
-    assert.equal(rows.filter((row) => row[0] === 'Projects page').length, 3);
+    assert.equal(rows.filter((row) => row[0] === 'Projects page').length, 4);
     assert.equal(rows.filter((row) => row[0] === 'Project categories').length, projectCategories.length);
 });
 
